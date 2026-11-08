@@ -61,11 +61,11 @@ export default function Main() {
   return (
     <Router>
       <div>
-        <header className="Main-header">
+        <header className="main-header">
           <div className="container">
             <div className="row">
               <div className="col-md-6">
-                <h1 className="Main-title">
+                <h1 className="main-title">
                   <Link
                     to="/"
                     onClick={() => {
@@ -102,7 +102,7 @@ export default function Main() {
             </div>
           </div>
         </header>
-        <div className="Main">
+        <div className="main">
           <div className="container box-container">
             <div className="row">
               <div className="col-md-12">

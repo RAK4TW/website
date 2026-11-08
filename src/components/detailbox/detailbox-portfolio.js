@@ -69,14 +69,14 @@ export default function DetailboxProjects({ history }) {
             </div>
             <div className="col-md-12">
               <h3 style={{ color: "#1E8CE1", marginTop: "1rem" }}>
-                <Link
-                  to="https://github.com/RAK4TW"
+                <a
+                  href="https://github.com/RAK4TW"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{ marginTop: "1rem" }}
                 >
                   View My Github
-                </Link>
+                </a>
               </h3>
             </div>
           </div>
