@@ -4,7 +4,7 @@ import text from "@/content/site-text.json";
 
 export default function Header() {
     return (
-        <header className="border-b-[5px] border-legacy-border bg-white px-5 pb-5 pt-10 text-black">
+        <header className="border-b-[5px] border-site-border bg-white px-5 pb-5 pt-10 text-black">
             <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 md:flex-row">
                 <div className="text-center md:text-left">
                     <h1 className="text-[1.8rem] font-normal text-brand-blue">

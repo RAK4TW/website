@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import text from "@/content/site-text.json";
 
+export const metadata: Metadata = {
+    title: text.site.pages.contact.title,
+    description: text.site.pages.contact.description,
+};
+
 export default function ContactPage() {
     return (
-        <section className="legacy-detail">
+        <section className="detail-panel">
             <div className="mb-6 flex items-start justify-between">
                 <h1 className="text-[1.5em] text-brand-blue">{text.contact.title}</h1>
                 <Link href="/" className="text-brand-blue no-underline">{text.contact.closeLabel}</Link>

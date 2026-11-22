@@ -44,14 +44,14 @@
   --background: #ffffff;
   --foreground: #171717;
   --brand-blue: #0078d7;
-  --legacy-border: #cccccc;
+  --site-border: #cccccc;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-brand-blue: var(--brand-blue);
-  --color-legacy-border: var(--legacy-border);
+  --color-site-border: var(--site-border);
   --font-display: "Bangers", cursive;
   --font-body: "Oswald", sans-serif;
   --font-sans: "Open Sans", sans-serif;
@@ -65,13 +65,13 @@ body {
   font-family: "Bangers", cursive;
 }
 
-.legacy-main {
+.site-main {
   position: relative;
   min-height: 645px;
   overflow: hidden;
 }
 
-.legacy-main::after {
+.site-main::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -81,28 +81,28 @@ body {
   background-repeat: repeat;
 }
 
-.legacy-card {
+.project-card {
   min-height: 260px;
   margin: 40px 0;
   padding: 20px;
-  border: 1px solid var(--legacy-border);
+  border: 1px solid var(--site-border);
   background: #fff;
   transition: border-color 150ms ease, transform 150ms ease;
 }
 
-.legacy-card:hover {
+.project-card:hover {
   transform: translateY(-2px);
   border-color: var(--brand-blue);
 }
 
-.legacy-detail {
+.detail-panel {
   margin: 40px 0;
-  border: 1px solid var(--legacy-border);
+  border: 1px solid var(--site-border);
   background: #fff;
   padding: 20px;
 }
 
-@keyframes legacy-zoombg {
+@keyframes background-zoom {
   0% {
     opacity: 0;
     background-size: 100%;
@@ -124,32 +124,32 @@ body {
   }
 }
 
-.legacy-detail {
+.detail-panel {
   animation: slideInRight 500ms both;
 }
 
-.legacy-home-content {
+.home-content {
   animation: fadeIn 500ms both;
 }
 
 @media (min-width: 1024px) {
-  .legacy-main::after {
-    animation: legacy-zoombg 32s linear infinite;
+  .site-main::after {
+    animation: background-zoom 32s linear infinite;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
 
-  .legacy-detail,
-  .legacy-home-content,
-  .legacy-card:hover,
-  .legacy-main::after {
+  .detail-panel,
+  .home-content,
+  .project-card:hover,
+  .site-main::after {
     animation: none;
   }
 }
 
 @media (max-width: 768px) {
-  .legacy-card {
+  .project-card {
     min-height: 250px;
   }
 }
