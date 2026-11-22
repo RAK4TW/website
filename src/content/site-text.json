@@ -1,0 +1,124 @@
+{
+  "site": {
+    "metadata": {
+      "title": "Ryan Koskela - Web developer, writer, sports and food/drink aficionado",
+      "description": "Ryan Koskela's web development portfolio and personal website."
+    },
+    "header": {
+      "name": "Ryan Koskela",
+      "tagline": "Web developer, writer, sports and food/drink aficionado, and so much more"
+    },
+    "navigation": {
+      "label": "Primary navigation",
+      "links": [
+        { "href": "/about", "label": "About" },
+        { "href": "/portfolio", "label": "Portfolio" },
+        { "href": "/contact", "label": "Contact" },
+        { "href": "/ideas", "label": "Ideas" }
+      ]
+    },
+    "footer": {
+      "credits": "Created With: Next.js, React & Tailwind CSS",
+      "copyright": "© {year} Ryan Koskela"
+    }
+  },
+  "home": {
+    "cards": [
+      {
+        "href": "/about",
+        "title": "About Me",
+        "tagline": "A few of my interests, a few biographical details, and more",
+        "preview": ["Biographical Info, Personal and Professional", "My Resume"]
+      },
+      {
+        "href": "/portfolio",
+        "title": "Portfolio",
+        "tagline": "Showcase of my work and accomplishments",
+        "preview": ["Past Professional Projects", "Fun Personal Projects"]
+      },
+      {
+        "href": "/contact",
+        "title": "Contact Info",
+        "tagline": "Methods of getting in touch with me",
+        "preview": ["Email", "Instagram"]
+      },
+      {
+        "href": "/ideas",
+        "title": "Items of Interest",
+        "tagline": "Musings and ideas of mine",
+        "preview": ["Projects and Endeavors", "Things That Caught My Interest"]
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "closeLabel": "Close [X]",
+    "paragraphs": [
+      "After taking interest in a variety of different careers, I ended up finding a love and passion for web development, specifically front end development. My specialties are in creating custom JavaScript and CSS solutions for unique UI/UX experiences, utilizing APIs, and performing fast and efficient updates to existing sites. I also have a strong background in WordPress and graphic design.",
+      "Aside from development, you'll likely find me playing and watching sports, hitting the gym, trying new drinks, brewing coffee with just about every type of coffee maker, driving to random places, and playing guitar."
+    ],
+    "resume": {
+      "href": "https://docs.google.com/document/d/1PjxA74T9jaK7tIfxfmi4hSi1nuNQwe_Jl2MwaLIK2SQ/edit?usp=sharing",
+      "label": "View Resume"
+    },
+    "portraitAlt": "Ryan Koskela - Web Developer"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "closeLabel": "Close [X]",
+    "description": "A selection of professional work and accomplishments.",
+    "codeSamplesLabel": "View Code Samples",
+    "github": {
+      "href": "https://github.com/RAK4TW",
+      "label": "GitHub"
+    },
+    "projects": [
+      { "title": "Surity", "href": "https://www.surity.care", "image": "/legacy/surity.jpg", "description": "Website design and front-end implementation for Surity medical device solutions." },
+      { "title": "SureSmile", "href": "https://www.suresmile.com", "image": "/legacy/suresmile.jpg", "description": "Orthodontic product experience and responsive web development." },
+      { "title": "Byte", "href": "https://web.archive.org/web/20241007185421/https://www.byte.com/", "image": "/legacy/byte_thumb.jpg", "description": "Care-system web experience with a focus on clear calls to action." },
+      { "title": "Agility Fuel Solutions", "href": "https://www.agilityfuelsolutions.com", "image": "/legacy/agility.jpg", "description": "Custom UX/UI work for a national alternative-fuel solutions company." },
+      { "title": "Business Growth Innovators", "href": "https://www.businessgrowthinnovators.com", "image": "/legacy/bgi.jpg", "description": "Responsive business website design and front-end development." },
+      { "title": "SDA Partnership USA", "href": "http://web.archive.org/web/20170723072442/http://www.sdapartnershipusa.com/sda-design.html", "image": "/legacy/sda.jpg", "description": "Custom UX/UI solution for an architecture firm's website." },
+      { "title": "Accelerated Mobile Pages", "href": "https://rak4tw.github.io/INTACT/", "image": "/legacy/intact-pic.jpg", "description": "AMP demonstration for fast, focused mobile content delivery." },
+      { "title": "Jewelry By Mardo", "href": "https://web.archive.org/web/20160430191043/http://jewelrybymardo.com/", "image": "/legacy/mardo.jpg", "description": "E-commerce and presentation work for a jewelry brand." },
+      { "title": "Jaguar Land Rover Facility Design", "href": "https://www.jaguarlandroverfacilitydesign.com/", "image": "/legacy/jlrfd.jpg", "description": "Commercial facility design showcase and responsive website." },
+      { "title": "VM-Tech", "href": "https://web.archive.org/web/20160726015500/https://vm-tech.com/", "image": "/legacy/vmt.jpg", "description": "Computer services website design and implementation." }
+    ]
+  },
+  "codeSamples": {
+    "title": "Code Samples",
+    "closeLabel": "Close [X]",
+    "description": "A selection of technical implementations and code samples from my projects.",
+    "downloadLabel": "Download Code Samples (.zip)",
+    "samples": [
+      { "title": "Pricing Cards", "description": "Three conversion-focused care-system plans with distinct visual states.", "image": "/legacy/cards.png" },
+      { "title": "Blockquotes", "description": "Attributed quotations using clear typography and editorial structure.", "image": "/legacy/quotes.png" },
+      { "title": "Masonry", "description": "Responsive mixed-size image layout with an accessible Instagram-style feed.", "image": "/legacy/masonry.png" },
+      { "title": "Video Slider", "description": "Customer testimonial presentation designed for repeatable carousel content.", "image": "/legacy/videoslider.png" }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "closeLabel": "Close [X]",
+    "emailPrefix": "Email me at",
+    "emailLabel": "RyanAK@gmail.com",
+    "emailHref": "mailto:ryanak@gmail.com",
+    "instagramPrefix": "Instagram:",
+    "instagramLabel": "@RAK4TW",
+    "instagramHref": "https://www.instagram.com/rak4tw"
+  },
+  "ideas": {
+    "title": "Ideas",
+    "closeLabel": "Close [X]",
+    "links": [
+      {
+        "href": "https://docs.google.com/document/d/1EhHDz80GcQfNDdqzFOhxaWscoF2iO4GwymzhQQv0QhU/edit?usp=sharing",
+        "label": "My Writings"
+      },
+      {
+        "href": "https://www.ebay.com/usr/ryan_alex85",
+        "label": "eBay store"
+      }
+    ]
+  }
+}

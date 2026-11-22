@@ -1,26 +1,155 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Bangers";
+  src: url("/fonts/Bangers-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --brand-blue: #0078d7;
+  --legacy-border: #cccccc;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand-blue: var(--brand-blue);
+  --color-legacy-border: var(--legacy-border);
+  --font-display: "Bangers", cursive;
+  --font-body: "Oswald", sans-serif;
+  --font-sans: "Open Sans", sans-serif;
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Bangers", cursive;
+}
+
+.legacy-main {
+  position: relative;
+  min-height: 645px;
+  overflow: hidden;
+}
+
+.legacy-main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("/images/bgmesh.svg");
+  background-position: center;
+  background-repeat: repeat;
+}
+
+.legacy-card {
+  min-height: 260px;
+  margin: 40px 0;
+  padding: 20px;
+  border: 1px solid var(--legacy-border);
+  background: #fff;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.legacy-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-blue);
+}
+
+.legacy-detail {
+  margin: 40px 0;
+  border: 1px solid var(--legacy-border);
+  background: #fff;
+  padding: 20px;
+}
+
+@keyframes legacy-zoombg {
+  0% {
+    opacity: 0;
+    background-size: 100%;
+  }
+
+  50% {
+    opacity: 1;
+    background-size: 160%;
+  }
+
+  75% {
+    opacity: 1;
+    background-size: 120%;
+  }
+
+  100% {
+    opacity: 0;
+    background-size: 80%;
+  }
+}
+
+.legacy-detail {
+  animation: slideInRight 500ms both;
+}
+
+.legacy-home-content {
+  animation: fadeIn 500ms both;
+}
+
+@media (min-width: 1024px) {
+  .legacy-main::after {
+    animation: legacy-zoombg 32s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .legacy-detail,
+  .legacy-home-content,
+  .legacy-card:hover,
+  .legacy-main::after {
+    animation: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .legacy-card {
+    min-height: 250px;
+  }
 }

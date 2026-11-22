@@ -1,34 +1,26 @@
 import type { Metadata } from "next";
-import type { LayoutProps } from "next/dist/client/layout";
-import { Geist, Geist_Mono } from "next/font/google";
+import "animate.css";
 import "./globals.css";
-import Header from "@/app/components/header/Header";
-import Footer from "@/app/components/footer/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import text from "@/content/site-text.json";
 
 export const metadata: Metadata = {
-  title: "Website",
-  description: "A modern website built with Next.js",
+  title: text.site.metadata.title,
+  description: text.site.metadata.description,
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+interface RootLayoutProps {
+  children: React.ReactNode;
+}
+
+export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="legacy-main flex-1"><div className="mx-auto w-full max-w-6xl px-4 sm:px-6">{children}</div></main>
         <Footer />
       </body>
     </html>
