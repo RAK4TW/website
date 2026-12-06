@@ -19,10 +19,10 @@ export default function PortfolioPage() {
                 {text.portfolio.description}
             </p>
             <div className="mb-8 flex flex-wrap gap-3">
-                <Link href="/code-samples" className="border border-brand-blue px-4 py-2 text-brand-blue no-underline">
+                <Link href="/code-samples" className="border border-brand-blue px-4 py-2 text-brand-blue no-underline hover:bg-brand-blue hover:text-white">
                     {text.portfolio.codeSamplesLabel}
                 </Link>
-                <a href={text.portfolio.github.href} target="_blank" rel="noreferrer" className="border border-brand-blue px-4 py-2 text-brand-blue no-underline">
+                <a href={text.portfolio.github.href} target="_blank" rel="noreferrer" className="border border-brand-blue px-4 py-2 text-brand-blue no-underline hover:bg-brand-blue hover:text-white">
                     {text.portfolio.github.label}
                 </a>
             </div>

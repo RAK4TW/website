@@ -1,4 +1,3 @@
-import text from "@/content/site-text.json";
 
 export default async function Footer() {
     "use cache";
