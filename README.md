@@ -29,8 +29,17 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+## Deploy on GitHub Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The `CI and deploy to GitHub Pages` workflow runs linting, tests, and a static build for pull requests targeting `master`. Successful builds pushed to `master` are deployed from the `out/` directory. You can also manually run the workflow from `master` with `workflow_dispatch`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To enable deployment, set the repository's Pages source to **GitHub Actions** in **Settings → Pages**. The custom domain is included in the export from `public/CNAME`.
+
+To build the static site locally, run:
+
+```bash
+npm ci
+npm run build
+```
+
+The generated site is written to `out/`.

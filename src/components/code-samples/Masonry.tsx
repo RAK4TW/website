@@ -1,3 +1,4 @@
+import type { ComponentProps } from "react";
 import { cn } from "../../utils/cn";
 import "./Masonry.css";
 
@@ -113,12 +114,10 @@ function InstagramIcon() {
   );
 }
 
-interface MasonryProps {
+interface MasonryProps extends ComponentProps<"section"> {
   images?: Image[];
   handle: string;
   message: string;
-  className?: string;
-  [key: string]: any;
 }
 
 function Masonry({
