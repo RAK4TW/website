@@ -83,7 +83,7 @@ body {
 
 .project-card {
   min-height: 260px;
-  margin: 40px 0 0;
+  margin: 20px 0 0;
   padding: 20px;
   border: 1px solid var(--site-border);
   background: #fff;
@@ -149,6 +149,10 @@ body {
 }
 
 @media (max-width: 768px) {
+  .site-main {
+    padding-bottom: 40px;
+  }
+
   .project-card {
     min-height: 250px;
   }
