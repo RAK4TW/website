@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bangers";
+  src: url("/fonts/Bangers-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("/fonts/Oswald-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --brand-blue: #0078d7;
+  --site-border: #cccccc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-blue: var(--brand-blue);
+  --color-site-border: var(--site-border);
+  --font-display: "Bangers", cursive;
+  --font-body: "Oswald", sans-serif;
+  --font-sans: "Open Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Bangers", cursive;
+}
+
+.site-main {
+  position: relative;
+  min-height: 645px;
+  overflow: hidden;
+}
+
+.site-main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("/images/bgmesh.svg");
+  background-position: center;
+  background-repeat: repeat;
+}
+
+.project-card {
+  min-height: 260px;
+  margin: 40px 0;
+  padding: 20px;
+  border: 1px solid var(--site-border);
+  background: #fff;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-blue);
+}
+
+.detail-panel {
+  margin: 40px 0;
+  border: 1px solid var(--site-border);
+  background: #fff;
+  padding: 20px;
+}
+
+@keyframes background-zoom {
+  0% {
+    opacity: 0;
+    background-size: 100%;
+  }
+
+  50% {
+    opacity: 1;
+    background-size: 160%;
+  }
+
+  75% {
+    opacity: 1;
+    background-size: 120%;
+  }
+
+  100% {
+    opacity: 0;
+    background-size: 80%;
+  }
+}
+
+.detail-panel {
+  animation: slideInRight 500ms both;
+}
+
+.home-content {
+  animation: fadeIn 500ms both;
+}
+
+@media (min-width: 1024px) {
+  .site-main::after {
+    animation: background-zoom 32s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .detail-panel,
+  .home-content,
+  .project-card:hover,
+  .site-main::after {
+    animation: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    min-height: 250px;
+  }
+}

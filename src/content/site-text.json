@@ -1,0 +1,171 @@
+{
+  "site": {
+    "metadata": {
+      "title": "Ryan Koskela - Web developer, writer, sports and food/drink aficionado",
+      "description": "Ryan Koskela's web development portfolio and personal website."
+    },
+    "header": {
+      "name": "Ryan Koskela",
+      "tagline": "Web developer, writer, sports and food/drink aficionado, and so much more"
+    },
+    "navigation": {
+      "label": "Primary navigation",
+      "links": [
+        { "href": "/about", "label": "About" },
+        { "href": "/portfolio", "label": "Portfolio" },
+        { "href": "/contact", "label": "Contact" },
+        { "href": "/ideas", "label": "Ideas" }
+      ]
+    },
+    "footer": {
+      "credits": "Created With: Next.js, React, Tailwind CSS & TypeScript",
+      "copyright": "© {year} Ryan Koskela"
+    },
+    "pages": {
+      "home": {
+        "title": "Ryan Koskela | Web Developer, Writer & Creative Professional",
+        "description": "Explore Ryan Koskela's web development work, portfolio, writing, code samples, and contact information."
+      },
+      "about": {
+        "title": "About Ryan Koskela",
+        "description": "Learn about Ryan Koskela's web development career, specialties, interests, and professional background."
+      },
+      "portfolio": {
+        "title": "Ryan Koskela's Portfolio",
+        "description": "Browse Ryan Koskela's production websites, React components, UI/UX designs, and professional development work."
+      },
+      "codeSamples": {
+        "title": "Web Development Code Samples",
+        "description": "View interactive React and CSS code samples, including pricing cards, blockquotes, masonry layouts, and video sliders."
+      },
+      "contact": {
+        "title": "Contact Ryan Koskela",
+        "description": "Contact Ryan Koskela by email or find him on Instagram."
+      },
+      "ideas": {
+        "title": "Ryan Koskela's Ideas and Writings",
+        "description": "Explore Ryan Koskela's writings, projects, and interests, including links to his articles and eBay store."
+      }
+    }
+  },
+  "home": {
+    "cards": [
+      {
+        "href": "/about",
+        "title": "About Me",
+        "tagline": "A few of my interests, a few biographical details, and more",
+        "preview": ["Biographical Info, Personal and Professional", "My Resume"]
+      },
+      {
+        "href": "/portfolio",
+        "title": "Portfolio",
+        "tagline": "Showcase of my work and accomplishments",
+        "preview": ["Past Professional Projects", "Fun Personal Projects"]
+      },
+      {
+        "href": "/contact",
+        "title": "Contact Info",
+        "tagline": "Methods of getting in touch with me",
+        "preview": ["Email", "Instagram"]
+      },
+      {
+        "href": "/ideas",
+        "title": "Items of Interest",
+        "tagline": "Musings and ideas of mine",
+        "preview": ["Projects and Endeavors", "Things That Caught My Interest"]
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "closeLabel": "Close [X]",
+    "paragraphs": [
+      "After taking interest in a variety of different careers, I ended up finding a love and passion for web development, specifically front end development. My specialties are in creating custom JavaScript and CSS solutions for unique UI/UX experiences, utilizing APIs, and performing fast and efficient updates to existing sites. I also have a strong background in WordPress and graphic design.",
+      "Aside from development, you'll likely find me playing and watching sports, hitting the gym, trying new drinks, brewing coffee with just about every type of coffee maker, driving to random places, and playing guitar."
+    ],
+    "resume": {
+      "href": "https://docs.google.com/document/d/1PjxA74T9jaK7tIfxfmi4hSi1nuNQwe_Jl2MwaLIK2SQ/edit?usp=sharing",
+      "label": "View Resume"
+    },
+    "portraitAlt": "Ryan Koskela - Web Developer"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "closeLabel": "Close [X]",
+    "description": "A selection of professional work and accomplishments.",
+    "codeSamplesLabel": "View Code Samples",
+    "github": {
+      "href": "https://github.com/RAK4TW",
+      "label": "GitHub"
+    },
+    "productionComponents": {
+      "title": "Production Components",
+      "description": "Select React components I've made.",
+      "items": [
+        { "title": "Pricing Cards", "href": "/code-samples", "image": "/assets/cards.png", "alt": "Pricing Cards component code sample" },
+        { "title": "Blockquotes", "href": "/code-samples", "image": "/assets/quotes.png", "alt": "Blockquotes component code sample" },
+        { "title": "Masonry", "href": "/code-samples", "image": "/assets/masonry.png", "alt": "Masonry component code sample" },
+        { "title": "Video Slider", "href": "/code-samples", "image": "/assets/videoslider.png", "alt": "Video slider component code sample" }
+      ]
+    },
+    "projects": [
+      { "title": "Surity", "href": "https://www.surity.care", "image": "/assets/surity.jpg", "description": "Medical device solutions company website built with Shopify/Hydrogen, using Shopify as a headless CMS and custom Hydrogen components." },
+      { "title": "SureSmile", "href": "https://www.suresmile.com", "image": "/assets/suresmile.jpg", "description": "Built from the ground up with Next.js/React and TypeScript, with a modern medical design for patients and doctors, including a case library and process documentation." },
+      { "title": "Byte", "href": "https://web.archive.org/web/20241007185421/https://www.byte.com/", "image": "/assets/byte_thumb.jpg", "description": "Developed a new Shopify site with a custom theme using modern CSS, HTML5, and JavaScript." },
+      { "title": "Agility Fuel Solutions", "href": "https://www.agilityfuelsolutions.com", "image": "/assets/agility.jpg", "description": "WordPress site with custom theme edits, CSS and JavaScript customization, plus WooCommerce integration." },
+      { "title": "Business Growth Innovators", "href": "https://www.businessgrowthinnovators.com", "image": "/assets/bgi.jpg", "description": "Developed the complete WordPress site, including design, images, and custom functionality." },
+      { "title": "SDA Partnership USA", "href": "http://web.archive.org/web/20170723072442/http://www.sdapartnershipusa.com/sda-design.html", "image": "/assets/sda.jpg", "description": "Custom UX/UI solution for an architecture firm's website." },
+      { "title": "Accelerated Mobile Pages (AMP)", "href": "https://rak4tw.github.io/INTACT/", "image": "/assets/intact-pic.jpg", "description": "Website design created and developed around the AMP framework for near-instant loading." },
+      { "title": "Jewelry By Mardo", "href": "https://web.archive.org/web/20160430191043/http://jewelrybymardo.com/", "image": "/assets/mardo.jpg", "description": "Translated a Photoshop design into a Bootstrap and Modx CMS implementation, with custom PHP for displaying varied jewelry content." },
+      { "title": "Jaguar Land Rover Facility Design", "href": "https://www.jaguarlandroverfacilitydesign.com/", "image": "/assets/jlrfd.jpg", "description": "Built and maintained an architecture document website for authorized members." },
+      { "title": "VM-Tech", "href": "https://web.archive.org/web/20160726015500/https://vm-tech.com/", "image": "/assets/vmt.jpg", "description": "Computer services website built on Modx CMS with a separate mobile site." }
+    ],
+    "productionTitle": "Production Websites",
+    "uiux": {
+      "title": "UI/UX Designs",
+      "description": "Mobile site concepts created in Photoshop, including UI/UX features and functionality.",
+      "items": [
+        { "href": "/assets/mdc1.jpg", "image": "/assets/mdc1.jpg", "alt": "Responsive Mobile Design concept 1" },
+        { "href": "/assets/mdc2.jpg", "image": "/assets/mdc2.jpg", "alt": "Responsive Mobile Design concept 2" },
+        { "href": "/assets/mdc3.jpg", "image": "/assets/mdc3.jpg", "alt": "Responsive Mobile Design concept 3" },
+        { "href": "/assets/mdc4.jpg", "image": "/assets/mdc4.jpg", "alt": "Responsive Mobile Design concept 4" }
+      ]
+    }
+  },
+  "codeSamples": {
+    "title": "Code Samples",
+    "closeLabel": "Close [X]",
+    "description": "A selection of technical implementations and code samples from my projects.",
+    "downloadLabel": "Download Code Samples (.zip)",
+    "samples": [
+      { "title": "Pricing Cards", "description": "Three conversion-focused care-system plans with distinct visual states.", "image": "/assets/cards.png" },
+      { "title": "Blockquotes", "description": "Attributed quotations using clear typography and editorial structure.", "image": "/assets/quotes.png" },
+      { "title": "Masonry", "description": "Responsive mixed-size image layout with an accessible Instagram-style feed.", "image": "/assets/masonry.png" },
+      { "title": "Video Slider", "description": "Customer testimonial presentation designed for repeatable carousel content.", "image": "/assets/videoslider.png" }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "closeLabel": "Close [X]",
+    "emailPrefix": "Email me at",
+    "emailLabel": "RyanAK@gmail.com",
+    "emailHref": "mailto:ryanak@gmail.com",
+    "instagramPrefix": "Instagram:",
+    "instagramLabel": "@RAK4TW",
+    "instagramHref": "https://www.instagram.com/rak4tw"
+  },
+  "ideas": {
+    "title": "Ideas",
+    "closeLabel": "Close [X]",
+    "links": [
+      {
+        "href": "https://docs.google.com/document/d/1EhHDz80GcQfNDdqzFOhxaWscoF2iO4GwymzhQQv0QhU/edit?usp=sharing",
+        "label": "My Writings"
+      },
+      {
+        "href": "https://www.ebay.com/usr/ryan_alex85",
+        "label": "eBay store"
+      }
+    ]
+  }
+}
