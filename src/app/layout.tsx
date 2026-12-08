@@ -22,7 +22,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       <GoogleAnalytics />
       <body className="min-h-full flex flex-col">
         <Header />
-        <main className="site-main flex-1"><div className="mx-auto w-full max-w-6xl px-4 sm:px-6 md:px-0">{children}</div></main>
+        <main className="site-main flex-1"><div className="mx-auto w-full max-w-6xl px-4 sm:px-6 md:px-4 xl:px-0">{children}</div></main>
         <Footer />
       </body>
     </html>
